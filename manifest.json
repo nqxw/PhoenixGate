@@ -1,6 +1,6 @@
 {
   "name": "PhoenixGate",
-  "description": "PhoenixGate 1.0.0 \u2014 unlock Phoenix early-access UI without Nitro (premium + experiment spoof).",
+  "description": "PhoenixGate 1.2.0 \u2014 holds classic RN; blocks Switch/native launch so process never hits No Access. Premium + experiment force included.",
   "authors": [
     {
       "name": "sy",
@@ -11,6 +11,6 @@
   "vendetta": {
     "icon": "ic_nitro_24px"
   },
-  "version": "1.0.0",
-  "hash": "62500a33133624b3906546623e73bd01fc74590c03f8434867fd75a1a0924a63"
+  "version": "1.2.0",
+  "hash": "64f9f881c5775ab712f82bec02c9dde18bb29bed7857ede64236e9e7d60df21c"
 }
